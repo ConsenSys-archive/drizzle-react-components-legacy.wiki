@@ -1,5 +1,5 @@
 # Steps
-1. Bump version: `npm --no-git-tag-version version patch|minor|major` (auto tag will be vx.y.z, want just x.y.z)
+1. Bump version: `npm --no-git-tag-version version patch|minor|major` (auto tag will be `vx.y.z`, want just `x.y.z`)
 1. Commit changes
 1. Add tag: `git tag x.y.z`
 1. Push commits and tag: `git push && git push --tags`
